@@ -1,0 +1,48 @@
+15models/ggml-base.bin
+models/ggml-nb-large.bin
+models/ggml-nb-large-q4_0.bin
+models/ggml-nb-large-q4_k.bin
+models/ggml-nb-large-q5_0.bin
+models/ggml-nb-large-q8_0.bin
+models/ggml-nb-medium.bin
+models/ggml-nb-medium-q4_0.bin
+models/ggml-nb-medium-q8_0.bin
+models/ggml-nb-small.bin
+models/ggml-nb-small-q4_0.bin
+models/ggml-nb-small-q8_0.bin
+models/ggml-base.bin
+whisper_print_timings:     load time =   558.06 ms
+whisper_print_timings:    total time =   965.38 ms
+models/ggml-nb-large.bin
+whisper_print_timings:     load time =  2171.06 ms
+whisper_print_timings:    total time =  2343.54 ms
+models/ggml-nb-large-q4_0.bin
+whisper_print_timings:     load time =  2033.88 ms
+whisper_print_timings:    total time =  2213.28 ms
+models/ggml-nb-large-q4_k.bin
+whisper_print_timings:     load time =  1979.66 ms
+whisper_print_timings:    total time =  2151.27 ms
+models/ggml-nb-large-q5_0.bin
+whisper_print_timings:     load time =  2040.89 ms
+whisper_print_timings:    total time =  2214.15 ms
+models/ggml-nb-large-q8_0.bin
+whisper_print_timings:     load time =  2151.80 ms
+whisper_print_timings:    total time =  2326.70 ms
+models/ggml-nb-medium.bin
+whisper_print_timings:     load time =  1781.86 ms
+whisper_print_timings:    total time =  2280.95 ms
+models/ggml-nb-medium-q4_0.bin
+whisper_print_timings:     load time =  1516.44 ms
+whisper_print_timings:    total time =  1947.85 ms
+models/ggml-nb-medium-q8_0.bin
+whisper_print_timings:     load time =  1575.94 ms
+whisper_print_timings:    total time =  2057.52 ms
+models/ggml-nb-small.bin
+whisper_print_timings:     load time =   895.86 ms
+whisper_print_timings:    total time =  1254.94 ms
+models/ggml-nb-small-q4_0.bin
+whisper_print_timings:     load time =   796.05 ms
+whisper_print_timings:    total time =  1138.13 ms
+models/ggml-nb-small-q8_0.bin
+whisper_print_timings:     load time =   828.95 ms
+whisper_print_timings:    total time =  1180.85 ms

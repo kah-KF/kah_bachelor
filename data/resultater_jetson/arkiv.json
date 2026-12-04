@@ -1,0 +1,39 @@
+{
+ "mapper": [
+  "testing"
+ ],
+ "okter": {
+  "jetson_20261105190358|test2|4": {
+   "mappe": "testing"
+  },
+  "jetson_20261105190144|test2|3": {
+   "mappe": "testing"
+  },
+  "jetson_20261105185803|test2|2": {
+   "mappe": "testing"
+  },
+  "jetson_20261105185330|test2|1": {
+   "mappe": "testing"
+  },
+  "jetson_20261105182839|Test1|4": {
+   "mappe": "testing"
+  },
+  "jetson_20261105175216|test1|1": {
+   "mappe": "testing"
+  },
+  "jetson_20261105174744|Test1|3": {
+   "mappe": "testing"
+  },
+  "jetson_20261105174529|Test1|2": {
+   "mappe": "testing"
+  },
+  "jetson_20261105174529|Test1|1": {
+   "mappe": "testing"
+  }
+ },
+ "meldinger": {
+  "jetson_20261111150103|test1|1#70": "nod",
+  "jetson_20261111150103|test1|1#63": "ingen",
+  "jetson_20261111150103|test1|1#33": "mulig_nod"
+ }
+}

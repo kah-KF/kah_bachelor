@@ -55,7 +55,7 @@ Hver mappe har en egen README som forklarer filene.
 1. Bygg whisper.cpp med `whisper-cli` (spor 1) og `whisper-server` (spor 2). Se whisper.cpp sin dokumentasjon.
 2. Last ned NB-Whisper-modeller i ggml-format fra [Nasjonalbiblioteket på Hugging Face](https://huggingface.co/NbAiLab) og legg dem i `models/`. Modellfilene er ikke lagt ved, fordi de er for store for GitHub.
 3. Spor 1: se [spor1_filbasert/README.md](spor1_filbasert/README.md).
-4. Spor 2: installer `jq bc python3 pulseaudio-utils time curl`, og start med `./spor2_sanntid/demo_start.sh`. Nettsiden åpnes på `http://localhost:8080`. For Pi 5 + AS settes adressen til arbeidsstasjonen med `WHISPER_URL=http://ADRESSE:8178`. Se [spor2_sanntid/BRUKSANVISNING.md](spor2_sanntid/BRUKSANVISNING.md).
+4. Spor 2: installer `jq bc python3 pulseaudio-utils time curl`, og start med `./spor2_sanntid/demo_start.sh`. Nettsiden åpnes på `http://localhost:8080`. Se [spor2_sanntid/BRUKSANVISNING.md](spor2_sanntid/BRUKSANVISNING.md).
 
 ## Bruk av KI
 

@@ -1,0 +1,75 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from '/home/bachelor/bachelor/whisper.cpp/models/ggml-nb-small.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 768
+whisper_model_load: n_audio_head  = 12
+whisper_model_load: n_audio_layer = 12
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 768
+whisper_model_load: n_text_head   = 12
+whisper_model_load: n_text_layer  = 12
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 3 (small)
+whisper_model_load: adding 1607 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =   487.01 MB
+whisper_model_load: model size    =  487.01 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   18.87 MB
+whisper_init_state: kv cross size =   56.62 MB
+whisper_init_state: kv pad  size  =    4.72 MB
+whisper_init_state: compute buffer (conv)   =   23.38 MB
+whisper_init_state: compute buffer (encode) =   33.85 MB
+whisper_init_state: compute buffer (cross)  =    6.20 MB
+whisper_init_state: compute buffer (decode) =   98.21 MB
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+operator(): processing 'varm.wav' (16000 samples, 1.0 sec), 4 threads, 1 processors, lang = no, task = transcribe, timestamps = 0 ...
+
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+operator(): processing 'bit_0006.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = no, task = transcribe, timestamps = 0 ...
+
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+operator(): processing 'bit_0008.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = no, task = transcribe, timestamps = 0 ...
+
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+operator(): processing 'bit_0009.wav' (80000 samples, 5.0 sec), 4 threads, 1 processors, lang = no, task = transcribe, timestamps = 0 ...
+
+Received second interrupt, terminating immediately.
+
+whisper server listening at http://127.0.0.1:8178
+
+Received request: varm.wav
+Successfully loaded varm.wav
+Running whisper.cpp inference on varm.wav
+Received request: bit_0006.wav
+Successfully loaded bit_0006.wav
+Running whisper.cpp inference on bit_0006.wav
+Received request: bit_0008.wav
+Successfully loaded bit_0008.wav
+Running whisper.cpp inference on bit_0008.wav
+Received request: bit_0009.wav
+Successfully loaded bit_0009.wav
+Running whisper.cpp inference on bit_0009.wav
+
+Caught signal 2, shutting down gracefully...

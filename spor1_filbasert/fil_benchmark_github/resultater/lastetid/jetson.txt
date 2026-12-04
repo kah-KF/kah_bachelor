@@ -1,0 +1,1414 @@
+models/ggml-base.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-base.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 512
+whisper_model_load: n_audio_head  = 8
+whisper_model_load: n_audio_layer = 6
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 512
+whisper_model_load: n_text_head   = 8
+whisper_model_load: n_text_layer  = 6
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 2 (base)
+whisper_model_load: adding 1608 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =   147.37 MB
+whisper_model_load: model size    =  147.37 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =    6.29 MB
+whisper_init_state: kv cross size =   18.87 MB
+whisper_init_state: kv pad  size  =    3.15 MB
+whisper_init_state: compute buffer (conv)   =   17.24 MB
+whisper_init_state: compute buffer (encode) =   23.09 MB
+whisper_init_state: compute buffer (cross)  =    4.66 MB
+whisper_init_state: compute buffer (decode) =   97.29 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:09.000]   - og det er kvarne med å skage ned og det er kvarne med å støm. I befinner oss tre nøy til skjermilsel for utsida kurs 2020-04.0.
+[00:00:09.000 --> 00:00:16.000]   Vi er en person med behov for med det synskje, hva som se hann måte i om, eller kværring.
+
+whisper_print_timings:     load time =  2035.28 ms
+whisper_print_timings:     fallbacks =   1 p /   0 h
+whisper_print_timings:      mel time =    31.81 ms
+whisper_print_timings:   sample time =  1559.24 ms /  1390 runs (     1.12 ms per run)
+whisper_print_timings:   encode time =   256.20 ms /     1 runs (   256.20 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  3654.08 ms /  1386 runs (     2.64 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  7611.39 ms
+models/ggml-base.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-base.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 512
+whisper_model_load: n_audio_head  = 8
+whisper_model_load: n_audio_layer = 6
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 512
+whisper_model_load: n_text_head   = 8
+whisper_model_load: n_text_layer  = 6
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 2 (base)
+whisper_model_load: adding 1608 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =   147.37 MB
+whisper_model_load: model size    =  147.37 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =    6.29 MB
+whisper_init_state: kv cross size =   18.87 MB
+whisper_init_state: kv pad  size  =    3.15 MB
+whisper_init_state: compute buffer (conv)   =   17.24 MB
+whisper_init_state: compute buffer (encode) =   23.09 MB
+whisper_init_state: compute buffer (cross)  =    4.66 MB
+whisper_init_state: compute buffer (decode) =   97.29 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:09.000]   - og det er kvarne med å skage ned og det er kvarne med å støm. I befinner oss tre nøy til skjermilsel for utsida kurs 2020-04.0.
+[00:00:09.000 --> 00:00:16.000]   Vi er en person med behov for med det synskje, hva som se hann måte i om, eller kværring.
+
+whisper_print_timings:     load time =   394.71 ms
+whisper_print_timings:     fallbacks =   1 p /   0 h
+whisper_print_timings:      mel time =    27.56 ms
+whisper_print_timings:   sample time =  1807.76 ms /  1390 runs (     1.30 ms per run)
+whisper_print_timings:   encode time =   217.74 ms /     1 runs (   217.74 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  3738.66 ms /  1386 runs (     2.70 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  6239.08 ms
+models/ggml-nb-large.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-large.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 32
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:        CUDA0 total size =  3094.36 MB
+whisper_model_load: model size    = 3094.36 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   83.89 MB
+whisper_init_state: kv cross size =  251.66 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   55.35 MB
+whisper_init_state: compute buffer (cross)  =    9.27 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.040 --> 00:00:06.120]   Skagen radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:06.200 --> 00:00:11.040]   Kurs 270, fart 12 knop. Vi har en person om bord
+[00:00:11.120 --> 00:00:15.860]   med behov for medisinsk assistanse. Håndmoder om helikopterevakuering.
+
+whisper_print_timings:     load time = 38615.72 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =   109.06 ms
+whisper_print_timings:   sample time =   363.93 ms /   385 runs (     0.95 ms per run)
+whisper_print_timings:   encode time =  2112.96 ms /     1 runs (  2112.96 ms per run)
+whisper_print_timings:   decode time =    80.16 ms /     1 runs (    80.16 ms per run)
+whisper_print_timings:   batchd time =  3511.04 ms /   382 runs (     9.19 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 45780.06 ms
+models/ggml-nb-large.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-large.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 32
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:        CUDA0 total size =  3094.36 MB
+whisper_model_load: model size    = 3094.36 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   83.89 MB
+whisper_init_state: kv cross size =  251.66 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   55.35 MB
+whisper_init_state: compute buffer (cross)  =    9.27 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.040 --> 00:00:06.120]   Skagen radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:06.200 --> 00:00:11.040]   Kurs 270, fart 12 knop. Vi har en person om bord
+[00:00:11.120 --> 00:00:15.860]   med behov for medisinsk assistanse. Håndmoder om helikopterevakuering.
+
+whisper_print_timings:     load time = 38069.78 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    90.90 ms
+whisper_print_timings:   sample time =   404.02 ms /   385 runs (     1.05 ms per run)
+whisper_print_timings:   encode time =  2212.64 ms /     1 runs (  2212.64 ms per run)
+whisper_print_timings:   decode time =    80.89 ms /     1 runs (    80.89 ms per run)
+whisper_print_timings:   batchd time =  3465.70 ms /   382 runs (     9.07 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 45255.14 ms
+models/ggml-nb-large-q4_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-large-q4_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 32
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 2
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:        CUDA0 total size =   888.78 MB
+whisper_model_load: model size    =  888.67 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   83.89 MB
+whisper_init_state: kv cross size =  251.66 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   55.35 MB
+whisper_init_state: compute buffer (cross)  =    9.27 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.040 --> 00:00:06.080]   Skagen radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:06.160 --> 00:00:11.040]   Kurs 270, fart 12 knop. Vi har en person om bord.
+[00:00:11.120 --> 00:00:15.820]   Med behov for medisinsk assistanse, håndmoder og helikopterevakuering.
+
+whisper_print_timings:     load time = 10908.05 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    29.17 ms
+whisper_print_timings:   sample time =   440.71 ms /   404 runs (     1.09 ms per run)
+whisper_print_timings:   encode time =  1146.49 ms /     1 runs (  1146.49 ms per run)
+whisper_print_timings:   decode time =    67.75 ms /     1 runs (    67.75 ms per run)
+whisper_print_timings:   batchd time =  2969.20 ms /   401 runs (     7.40 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 15959.99 ms
+models/ggml-nb-large-q4_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-large-q4_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 32
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 2
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:        CUDA0 total size =   888.78 MB
+whisper_model_load: model size    =  888.67 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   83.89 MB
+whisper_init_state: kv cross size =  251.66 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   55.35 MB
+whisper_init_state: compute buffer (cross)  =    9.27 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.040 --> 00:00:06.080]   Skagen radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:06.160 --> 00:00:11.040]   Kurs 270, fart 12 knop. Vi har en person om bord.
+[00:00:11.120 --> 00:00:15.820]   Med behov for medisinsk assistanse, håndmoder og helikopterevakuering.
+
+whisper_print_timings:     load time =  1136.24 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    29.22 ms
+whisper_print_timings:   sample time =   412.67 ms /   404 runs (     1.02 ms per run)
+whisper_print_timings:   encode time =   948.44 ms /     1 runs (   948.44 ms per run)
+whisper_print_timings:   decode time =    28.46 ms /     1 runs (    28.46 ms per run)
+whisper_print_timings:   batchd time =  2692.89 ms /   401 runs (     6.72 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  5506.13 ms
+models/ggml-nb-large-q4_k.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-large-q4_k.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 32
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 12
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:        CUDA0 total size =   888.78 MB
+whisper_model_load: model size    =  888.67 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   83.89 MB
+whisper_init_state: kv cross size =  251.66 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   55.35 MB
+whisper_init_state: compute buffer (cross)  =    9.27 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.040 --> 00:00:02.880]   Skagen radio, dette er KNM Storm.
+[00:00:02.960 --> 00:00:10.080]   Vi befinner oss tre nautiske mil sør for Utsira, kurs 270, fart 12 knop.
+[00:00:10.160 --> 00:00:15.840]   Vi har en person om bord med behov for medisinsk assistanse.
+
+whisper_print_timings:     load time = 10690.12 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    31.07 ms
+whisper_print_timings:   sample time =   313.46 ms /   314 runs (     1.00 ms per run)
+whisper_print_timings:   encode time =  1227.65 ms /     1 runs (  1227.65 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  1973.32 ms /   312 runs (     6.32 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 14613.58 ms
+models/ggml-nb-large-q4_k.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-large-q4_k.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 32
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 12
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:        CUDA0 total size =   888.78 MB
+whisper_model_load: model size    =  888.67 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   83.89 MB
+whisper_init_state: kv cross size =  251.66 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   55.35 MB
+whisper_init_state: compute buffer (cross)  =    9.27 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.040 --> 00:00:02.880]   Skagen radio, dette er KNM Storm.
+[00:00:02.960 --> 00:00:10.080]   Vi befinner oss tre nautiske mil sør for Utsira, kurs 270, fart 12 knop.
+[00:00:10.160 --> 00:00:15.840]   Vi har en person om bord med behov for medisinsk assistanse.
+
+whisper_print_timings:     load time =  3260.48 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    31.20 ms
+whisper_print_timings:   sample time =   318.38 ms /   314 runs (     1.01 ms per run)
+whisper_print_timings:   encode time =  1078.90 ms /     1 runs (  1078.90 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  2024.12 ms /   312 runs (     6.49 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  7013.34 ms
+models/ggml-nb-large-q5_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-large-q5_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 32
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 8
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:        CUDA0 total size =  1080.58 MB
+whisper_model_load: model size    = 1080.47 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   83.89 MB
+whisper_init_state: kv cross size =  251.66 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   55.35 MB
+whisper_init_state: compute buffer (cross)  =    9.27 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.040 --> 00:00:06.000]   Skagen radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:06.080 --> 00:00:10.800]   Kurs 270, fart 12 knop. Vi har en person om bord
+[00:00:10.880 --> 00:00:15.840]   med behov for medisinsk assistanse. Håndmoder om helikopterevakuering.
+
+whisper_print_timings:     load time = 12657.45 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    32.75 ms
+whisper_print_timings:   sample time =   403.64 ms /   392 runs (     1.03 ms per run)
+whisper_print_timings:   encode time =  1081.35 ms /     1 runs (  1081.35 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  3282.02 ms /   390 runs (     8.42 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 17936.88 ms
+models/ggml-nb-large-q5_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-large-q5_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 32
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 8
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:        CUDA0 total size =  1080.58 MB
+whisper_model_load: model size    = 1080.47 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   83.89 MB
+whisper_init_state: kv cross size =  251.66 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   55.35 MB
+whisper_init_state: compute buffer (cross)  =    9.27 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.040 --> 00:00:06.000]   Skagen radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:06.080 --> 00:00:10.800]   Kurs 270, fart 12 knop. Vi har en person om bord
+[00:00:10.880 --> 00:00:15.840]   med behov for medisinsk assistanse. Håndmoder om helikopterevakuering.
+
+whisper_print_timings:     load time =  3365.74 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    33.23 ms
+whisper_print_timings:   sample time =   403.89 ms /   392 runs (     1.03 ms per run)
+whisper_print_timings:   encode time =  1040.13 ms /     1 runs (  1040.13 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  3189.64 ms /   390 runs (     8.18 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  8431.31 ms
+models/ggml-nb-large-q8_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-large-q8_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 32
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 7
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:        CUDA0 total size =  1656.04 MB
+whisper_model_load: model size    = 1655.86 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   83.89 MB
+whisper_init_state: kv cross size =  251.66 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   55.35 MB
+whisper_init_state: compute buffer (cross)  =    9.27 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.040 --> 00:00:06.120]   Skagen radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:06.200 --> 00:00:11.040]   Kurs 270, fart 12 knop. Vi har en person om bord
+[00:00:11.120 --> 00:00:15.860]   med behov for medisinsk assistanse. Håndmoder om helikopterevakuering.
+
+whisper_print_timings:     load time = 19519.62 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    29.91 ms
+whisper_print_timings:   sample time =   395.34 ms /   383 runs (     1.03 ms per run)
+whisper_print_timings:   encode time =  1221.54 ms /     1 runs (  1221.54 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  2785.47 ms /   381 runs (     7.31 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 24570.43 ms
+models/ggml-nb-large-q8_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-large-q8_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 32
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 7
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:        CUDA0 total size =  1656.04 MB
+whisper_model_load: model size    = 1655.86 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   83.89 MB
+whisper_init_state: kv cross size =  251.66 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   55.35 MB
+whisper_init_state: compute buffer (cross)  =    9.27 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.040 --> 00:00:06.120]   Skagen radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:06.200 --> 00:00:11.040]   Kurs 270, fart 12 knop. Vi har en person om bord
+[00:00:11.120 --> 00:00:15.860]   med behov for medisinsk assistanse. Håndmoder om helikopterevakuering.
+
+whisper_print_timings:     load time = 19552.80 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    31.85 ms
+whisper_print_timings:   sample time =   394.01 ms /   383 runs (     1.03 ms per run)
+whisper_print_timings:   encode time =  1270.06 ms /     1 runs (  1270.06 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  2851.98 ms /   381 runs (     7.49 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 24572.37 ms
+models/ggml-nb-medium.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-medium.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1024
+whisper_model_load: n_audio_head  = 16
+whisper_model_load: n_audio_layer = 24
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1024
+whisper_model_load: n_text_head   = 16
+whisper_model_load: n_text_layer  = 24
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 4 (medium)
+whisper_model_load: adding 1607 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =  1533.14 MB
+whisper_model_load: model size    = 1533.14 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   50.33 MB
+whisper_init_state: kv cross size =  150.99 MB
+whisper_init_state: kv pad  size  =    6.29 MB
+whisper_init_state: compute buffer (conv)   =   29.53 MB
+whisper_init_state: compute buffer (encode) =   44.60 MB
+whisper_init_state: compute buffer (cross)  =    7.73 MB
+whisper_init_state: compute buffer (decode) =   99.12 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:05.760]   Skagen Radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:05.880 --> 00:00:13.080]   Kurs 270. Fart 12 knop. Vi har en person om bord med behov for medisinsk assistanse.
+[00:00:13.200 --> 00:00:15.800]   Han må gjøre om helikopteremakuering.
+
+whisper_print_timings:     load time = 18570.55 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    28.44 ms
+whisper_print_timings:   sample time =   437.99 ms /   408 runs (     1.07 ms per run)
+whisper_print_timings:   encode time =   861.19 ms /     1 runs (   861.19 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  2682.96 ms /   406 runs (     6.61 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 22956.79 ms
+models/ggml-nb-medium.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-medium.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1024
+whisper_model_load: n_audio_head  = 16
+whisper_model_load: n_audio_layer = 24
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1024
+whisper_model_load: n_text_head   = 16
+whisper_model_load: n_text_layer  = 24
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 4 (medium)
+whisper_model_load: adding 1607 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =  1533.14 MB
+whisper_model_load: model size    = 1533.14 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   50.33 MB
+whisper_init_state: kv cross size =  150.99 MB
+whisper_init_state: kv pad  size  =    6.29 MB
+whisper_init_state: compute buffer (conv)   =   29.53 MB
+whisper_init_state: compute buffer (encode) =   44.60 MB
+whisper_init_state: compute buffer (cross)  =    7.73 MB
+whisper_init_state: compute buffer (decode) =   99.12 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:05.760]   Skagen Radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:05.880 --> 00:00:13.080]   Kurs 270. Fart 12 knop. Vi har en person om bord med behov for medisinsk assistanse.
+[00:00:13.200 --> 00:00:15.800]   Han må gjøre om helikopteremakuering.
+
+whisper_print_timings:     load time =  2759.31 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    24.72 ms
+whisper_print_timings:   sample time =   422.09 ms /   408 runs (     1.03 ms per run)
+whisper_print_timings:   encode time =   622.43 ms /     1 runs (   622.43 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  2463.56 ms /   406 runs (     6.07 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  6580.40 ms
+models/ggml-nb-medium-q4_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-medium-q4_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1024
+whisper_model_load: n_audio_head  = 16
+whisper_model_load: n_audio_layer = 24
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1024
+whisper_model_load: n_text_head   = 16
+whisper_model_load: n_text_layer  = 24
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 2
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 4 (medium)
+whisper_model_load: adding 1607 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =   443.87 MB
+whisper_model_load: model size    =  443.87 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   50.33 MB
+whisper_init_state: kv cross size =  150.99 MB
+whisper_init_state: kv pad  size  =    6.29 MB
+whisper_init_state: compute buffer (conv)   =   29.53 MB
+whisper_init_state: compute buffer (encode) =   44.60 MB
+whisper_init_state: compute buffer (cross)  =    7.73 MB
+whisper_init_state: compute buffer (decode) =   99.12 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:05.760]   Skagen Radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:05.880 --> 00:00:13.080]   Kurs 270 fart 12 knop. Vi har en person om bord med behov for medisinsk assistanse.
+[00:00:13.200 --> 00:00:15.800]   Han motar om helikopteremakuering.
+
+whisper_print_timings:     load time =  5299.79 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    26.27 ms
+whisper_print_timings:   sample time =   426.27 ms /   405 runs (     1.05 ms per run)
+whisper_print_timings:   encode time =   843.96 ms /     1 runs (   843.96 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  1839.62 ms /   403 runs (     4.56 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  8666.40 ms
+models/ggml-nb-medium-q4_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-medium-q4_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1024
+whisper_model_load: n_audio_head  = 16
+whisper_model_load: n_audio_layer = 24
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1024
+whisper_model_load: n_text_head   = 16
+whisper_model_load: n_text_layer  = 24
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 2
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 4 (medium)
+whisper_model_load: adding 1607 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =   443.87 MB
+whisper_model_load: model size    =  443.87 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   50.33 MB
+whisper_init_state: kv cross size =  150.99 MB
+whisper_init_state: kv pad  size  =    6.29 MB
+whisper_init_state: compute buffer (conv)   =   29.53 MB
+whisper_init_state: compute buffer (encode) =   44.60 MB
+whisper_init_state: compute buffer (cross)  =    7.73 MB
+whisper_init_state: compute buffer (decode) =   99.12 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:05.760]   Skagen Radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:05.880 --> 00:00:13.080]   Kurs 270 fart 12 knop. Vi har en person om bord med behov for medisinsk assistanse.
+[00:00:13.200 --> 00:00:15.800]   Han motar om helikopteremakuering.
+
+whisper_print_timings:     load time =  2075.84 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    24.47 ms
+whisper_print_timings:   sample time =   452.22 ms /   405 runs (     1.12 ms per run)
+whisper_print_timings:   encode time =   636.83 ms /     1 runs (   636.83 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  1865.58 ms /   403 runs (     4.63 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  5208.67 ms
+models/ggml-nb-medium-q8_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-medium-q8_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1024
+whisper_model_load: n_audio_head  = 16
+whisper_model_load: n_audio_layer = 24
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1024
+whisper_model_load: n_text_head   = 16
+whisper_model_load: n_text_layer  = 24
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 7
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 4 (medium)
+whisper_model_load: adding 1607 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =   822.75 MB
+whisper_model_load: model size    =  822.75 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   50.33 MB
+whisper_init_state: kv cross size =  150.99 MB
+whisper_init_state: kv pad  size  =    6.29 MB
+whisper_init_state: compute buffer (conv)   =   29.53 MB
+whisper_init_state: compute buffer (encode) =   44.60 MB
+whisper_init_state: compute buffer (cross)  =    7.73 MB
+whisper_init_state: compute buffer (decode) =   99.12 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:05.760]   Skagen Radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:05.880 --> 00:00:13.080]   Kurs 270. Fart 12 knop. Vi har en person om bord med behov for medisinsk assistanse.
+[00:00:13.200 --> 00:00:15.800]   Han må gjøre om helikopteremakuering.
+
+whisper_print_timings:     load time =  9900.32 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    25.71 ms
+whisper_print_timings:   sample time =   466.87 ms /   408 runs (     1.14 ms per run)
+whisper_print_timings:   encode time =   856.11 ms /     1 runs (   856.11 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  2102.20 ms /   406 runs (     5.18 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time = 13632.27 ms
+models/ggml-nb-medium-q8_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-medium-q8_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1024
+whisper_model_load: n_audio_head  = 16
+whisper_model_load: n_audio_layer = 24
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1024
+whisper_model_load: n_text_head   = 16
+whisper_model_load: n_text_layer  = 24
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 7
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 4 (medium)
+whisper_model_load: adding 1607 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =   822.75 MB
+whisper_model_load: model size    =  822.75 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   50.33 MB
+whisper_init_state: kv cross size =  150.99 MB
+whisper_init_state: kv pad  size  =    6.29 MB
+whisper_init_state: compute buffer (conv)   =   29.53 MB
+whisper_init_state: compute buffer (encode) =   44.60 MB
+whisper_init_state: compute buffer (cross)  =    7.73 MB
+whisper_init_state: compute buffer (decode) =   99.12 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:05.760]   Skagen Radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:05.880 --> 00:00:13.080]   Kurs 270. Fart 12 knop. Vi har en person om bord med behov for medisinsk assistanse.
+[00:00:13.200 --> 00:00:15.800]   Han må gjøre om helikopteremakuering.
+
+whisper_print_timings:     load time =  6464.12 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    25.92 ms
+whisper_print_timings:   sample time =   358.31 ms /   408 runs (     0.88 ms per run)
+whisper_print_timings:   encode time =   666.01 ms /     1 runs (   666.01 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  1830.25 ms /   406 runs (     4.51 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  9603.31 ms
+models/ggml-nb-small.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-small.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 768
+whisper_model_load: n_audio_head  = 12
+whisper_model_load: n_audio_layer = 12
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 768
+whisper_model_load: n_text_head   = 12
+whisper_model_load: n_text_layer  = 12
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 3 (small)
+whisper_model_load: adding 1607 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =   487.01 MB
+whisper_model_load: model size    =  487.01 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   18.87 MB
+whisper_init_state: kv cross size =   56.62 MB
+whisper_init_state: kv pad  size  =    4.72 MB
+whisper_init_state: compute buffer (conv)   =   23.38 MB
+whisper_init_state: compute buffer (encode) =   33.85 MB
+whisper_init_state: compute buffer (cross)  =    6.20 MB
+whisper_init_state: compute buffer (decode) =   98.21 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.060 --> 00:00:05.820]   Skagen radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:05.940 --> 00:00:12.980]   Kurs 270. Fart 12 knop. Vi har en person om bord med behov for medisinsk assistanse.
+[00:00:13.100 --> 00:00:15.820]   Han må til Rollen. Helikopterevakuering.
+
+whisper_print_timings:     load time =  5825.15 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    31.64 ms
+whisper_print_timings:   sample time =   376.79 ms /   370 runs (     1.02 ms per run)
+whisper_print_timings:   encode time =   335.86 ms /     1 runs (   335.86 ms per run)
+whisper_print_timings:   decode time =    82.55 ms /     4 runs (    20.64 ms per run)
+whisper_print_timings:   batchd time =  1417.67 ms /   364 runs (     3.89 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  8186.63 ms
+models/ggml-nb-small.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-small.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 768
+whisper_model_load: n_audio_head  = 12
+whisper_model_load: n_audio_layer = 12
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 768
+whisper_model_load: n_text_head   = 12
+whisper_model_load: n_text_layer  = 12
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 3 (small)
+whisper_model_load: adding 1607 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =   487.01 MB
+whisper_model_load: model size    =  487.01 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   18.87 MB
+whisper_init_state: kv cross size =   56.62 MB
+whisper_init_state: kv pad  size  =    4.72 MB
+whisper_init_state: compute buffer (conv)   =   23.38 MB
+whisper_init_state: compute buffer (encode) =   33.85 MB
+whisper_init_state: compute buffer (cross)  =    6.20 MB
+whisper_init_state: compute buffer (decode) =   98.21 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.060 --> 00:00:05.820]   Skagen radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:05.940 --> 00:00:12.980]   Kurs 270. Fart 12 knop. Vi har en person om bord med behov for medisinsk assistanse.
+[00:00:13.100 --> 00:00:15.820]   Han må til Rollen. Helikopterevakuering.
+
+whisper_print_timings:     load time =   713.21 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    26.63 ms
+whisper_print_timings:   sample time =   378.02 ms /   370 runs (     1.02 ms per run)
+whisper_print_timings:   encode time =   292.15 ms /     1 runs (   292.15 ms per run)
+whisper_print_timings:   decode time =    66.93 ms /     4 runs (    16.73 ms per run)
+whisper_print_timings:   batchd time =  1327.46 ms /   364 runs (     3.65 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  2873.41 ms
+models/ggml-nb-small-q4_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-small-q4_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 768
+whisper_model_load: n_audio_head  = 12
+whisper_model_load: n_audio_layer = 12
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 768
+whisper_model_load: n_text_head   = 12
+whisper_model_load: n_text_layer  = 12
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 2
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 3 (small)
+whisper_model_load: adding 1607 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =   144.90 MB
+whisper_model_load: model size    =  144.86 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   18.87 MB
+whisper_init_state: kv cross size =   56.62 MB
+whisper_init_state: kv pad  size  =    4.72 MB
+whisper_init_state: compute buffer (conv)   =   23.38 MB
+whisper_init_state: compute buffer (encode) =   33.85 MB
+whisper_init_state: compute buffer (cross)  =    6.20 MB
+whisper_init_state: compute buffer (decode) =   98.21 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.060 --> 00:00:06.060]   Skagen radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:06.180 --> 00:00:12.980]   Kull 270. Fart 12 knop. Vi har en person om bord med behov for medisinsk assistanse.
+[00:00:13.100 --> 00:00:15.820]   Han må til rom helikopterevakuering.
+
+whisper_print_timings:     load time =  1882.96 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    27.41 ms
+whisper_print_timings:   sample time =   446.82 ms /   441 runs (     1.01 ms per run)
+whisper_print_timings:   encode time =   330.25 ms /     1 runs (   330.25 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =   991.11 ms /   439 runs (     2.26 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  3748.87 ms
+models/ggml-nb-small-q4_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-small-q4_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 768
+whisper_model_load: n_audio_head  = 12
+whisper_model_load: n_audio_layer = 12
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 768
+whisper_model_load: n_text_head   = 12
+whisper_model_load: n_text_layer  = 12
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 2
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 3 (small)
+whisper_model_load: adding 1607 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =   144.90 MB
+whisper_model_load: model size    =  144.86 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   18.87 MB
+whisper_init_state: kv cross size =   56.62 MB
+whisper_init_state: kv pad  size  =    4.72 MB
+whisper_init_state: compute buffer (conv)   =   23.38 MB
+whisper_init_state: compute buffer (encode) =   33.85 MB
+whisper_init_state: compute buffer (cross)  =    6.20 MB
+whisper_init_state: compute buffer (decode) =   98.21 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.060 --> 00:00:06.060]   Skagen radio, dette er KNM Storm. Vi befinner oss tre nautiske mil sør for Utsira.
+[00:00:06.180 --> 00:00:12.980]   Kull 270. Fart 12 knop. Vi har en person om bord med behov for medisinsk assistanse.
+[00:00:13.100 --> 00:00:15.820]   Han må til rom helikopterevakuering.
+
+whisper_print_timings:     load time =   397.00 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    25.16 ms
+whisper_print_timings:   sample time =   453.58 ms /   441 runs (     1.03 ms per run)
+whisper_print_timings:   encode time =   301.19 ms /     1 runs (   301.19 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =   999.37 ms /   439 runs (     2.28 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  2236.07 ms
+models/ggml-nb-small-q8_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-small-q8_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 768
+whisper_model_load: n_audio_head  = 12
+whisper_model_load: n_audio_layer = 12
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 768
+whisper_model_load: n_text_head   = 12
+whisper_model_load: n_text_layer  = 12
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 7
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 3 (small)
+whisper_model_load: adding 1607 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =   263.93 MB
+whisper_model_load: model size    =  263.87 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   18.87 MB
+whisper_init_state: kv cross size =   56.62 MB
+whisper_init_state: kv pad  size  =    4.72 MB
+whisper_init_state: compute buffer (conv)   =   23.38 MB
+whisper_init_state: compute buffer (encode) =   33.85 MB
+whisper_init_state: compute buffer (cross)  =    6.20 MB
+whisper_init_state: compute buffer (decode) =   98.21 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.060 --> 00:00:02.980]   Skagen radio, skagen radio, dette er KNM Storm.
+[00:00:03.100 --> 00:00:09.500]   Vi befinner oss tre nautiske mil sør for Utsira, kurs 270. Fart 12 knop.
+[00:00:09.620 --> 00:00:15.820]   Vi har en person om bord med behov for medisinsk assistanse.
+
+whisper_print_timings:     load time =  3209.87 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    28.18 ms
+whisper_print_timings:   sample time =   350.11 ms /   347 runs (     1.01 ms per run)
+whisper_print_timings:   encode time =   343.96 ms /     1 runs (   343.96 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =   844.77 ms /   345 runs (     2.45 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  4883.06 ms
+models/ggml-nb-small-q8_0.bin
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7485 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 7485 MiB
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-nb-small-q8_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 2
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 768
+whisper_model_load: n_audio_head  = 12
+whisper_model_load: n_audio_layer = 12
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 768
+whisper_model_load: n_text_head   = 12
+whisper_model_load: n_text_layer  = 12
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 7
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 3 (small)
+whisper_model_load: adding 1607 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        CUDA0 total size =   263.93 MB
+whisper_model_load: model size    =  263.87 MB
+whisper_backend_init_gpu: device 0: CUDA0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: CUDA0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: using CUDA0 backend
+whisper_init_state: kv self size  =   18.87 MB
+whisper_init_state: kv cross size =   56.62 MB
+whisper_init_state: kv pad  size  =    4.72 MB
+whisper_init_state: compute buffer (conv)   =   23.38 MB
+whisper_init_state: compute buffer (encode) =   33.85 MB
+whisper_init_state: compute buffer (cross)  =    6.20 MB
+whisper_init_state: compute buffer (decode) =   98.21 MB
+read_audio_data: reading audio data from 'testlyd/T1_vhf.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 6 | WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CUDA : ARCHS = 870 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'testlyd/T1_vhf.wav' (253743 samples, 15.9 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = no, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.060 --> 00:00:02.980]   Skagen radio, skagen radio, dette er KNM Storm.
+[00:00:03.100 --> 00:00:09.500]   Vi befinner oss tre nautiske mil sør for Utsira, kurs 270. Fart 12 knop.
+[00:00:09.620 --> 00:00:15.820]   Vi har en person om bord med behov for medisinsk assistanse.
+
+whisper_print_timings:     load time =   447.05 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    24.10 ms
+whisper_print_timings:   sample time =   348.71 ms /   347 runs (     1.00 ms per run)
+whisper_print_timings:   encode time =   302.27 ms /     1 runs (   302.27 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =   848.04 ms /   345 runs (     2.46 ms per run)
+whisper_print_timings:   prompt time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:    total time =  2031.14 ms
