@@ -1,6 +1,6 @@
 # Sanntids talegjenkjenning på begrenset maskinvare
 
-Dette prosjektet undersøker hvilken maskinvare som kreves for å kjøre en lokal talegjenkjenningsmodell på maritim radiokommunikasjon, og om det kan gjøres i sanntid. Det er en bacheloroppgave ved Sjøkrigsskolen (2026), skrevet av Jakobsen, Furunes og Sand-Haugerud.
+Dette prosjektet undersøker hvilken maskinvare som kreves for å kjøre en lokal talegjenkjenningsmodell på maritim radiokommunikasjon, og om det kan gjøres i sanntid.
 
 All transkripsjon gjøres med norsktilpassede Whisper-modeller (NB-Whisper) og Whisper base gjennom [whisper.cpp](https://github.com/ggml-org/whisper.cpp). Prosjektet består av to forsøksspor som utfyller hverandre: spor 1 sammenligner maskinvare og modeller under like forhold, og spor 2 tester hvordan løsningen fungerer i kontinuerlig drift.
 
